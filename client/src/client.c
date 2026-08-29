@@ -19,7 +19,7 @@ int main(void)
 	// Usando el logger creado previamente
 	// Escribi: "Hola! Soy un log"
 	if (!logger) {
-		printf("Error en la creación del logger.");
+		printf("Error en la creación del logger. asdadadas");
 		return EXIT_FAILURE;
 	}
 	log_info(logger, "Hola! Soy un log");
